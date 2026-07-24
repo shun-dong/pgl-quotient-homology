@@ -1,0 +1,985 @@
+{
+  "definition": {
+    "proper_part": "Qbar(M) = Q(M) minus its rank-zero minimum and M.",
+    "q_equals_one_convention": "For q=1 only, PG(R-1,1) means the combinatorial free matroid U_{R,R}, with natural symmetry group S_R. No finite field GF(1) or actual PGL_R(1) is constructed.",
+    "quotient": "N <= M iff L(N) is a subset of L(M) on the same labelled ground set (identity strong map).",
+    "rank_convention": "vector_rank R = matroid rank; geometry is PG(R-1,q); top reduced homology degree is R-2."
+  },
+  "geometry": {
+    "display_name": "PG(3,2)",
+    "flats_by_rank": {
+      "0": 1,
+      "1": 15,
+      "2": 35,
+      "3": 15,
+      "4": 1
+    },
+    "formal_projective_name": "PG(3,2)",
+    "is_actual_finite_field": true,
+    "model_kind": "finite_field_projective_geometry",
+    "number_of_flats": 67,
+    "number_of_points": 15,
+    "projective_dimension": 3,
+    "projective_dimension_is_formal": false,
+    "q": 2,
+    "semantic_note": "Constructed over the genuine finite field GF(q).",
+    "symmetry_group_name": "PGL(4,2)",
+    "vector_rank": 4
+  },
+  "homology": {
+    "selected_method": "shellable-euler",
+    "shellable_euler": {
+      "coefficient_ring": "ZZ",
+      "f_vector": [
+        1514,
+        28270,
+        130112
+      ],
+      "homology_concentrated_in_top_degree": true,
+      "method": "shellability_plus_reduced_euler_characteristic",
+      "moebius_number": 103355,
+      "reduced_betti_numbers": {
+        "2": 103355
+      },
+      "reduced_euler_characteristic": 103355,
+      "theorem_boundary": "Uses purity and shellability of the proper quotient order complex; no boundary-matrix rank was computed in this mode.",
+      "top_degree": 2,
+      "torsion_free": true
+    }
+  },
+  "limits": {
+    "max_chains": 5000000,
+    "max_cuts_per_object": 500000,
+    "max_group_order": 2000000,
+    "max_quotients": 200000
+  },
+  "quotient_poset": {
+    "comparability_counts_by_rank": {
+      "1<2": 13082,
+      "1<3": 2106,
+      "2<3": 13082
+    },
+    "cover_counts_by_rank": {
+      "1->0": 66,
+      "2->1": 13082,
+      "3->2": 13082,
+      "4->3": 66
+    },
+    "enumeration_stats": {
+      "duplicate_quotients": 24781,
+      "elementary_quotients_built": 26296,
+      "modular_cuts_seen": 26296
+    },
+    "level_sizes": {
+      "0": 1,
+      "1": 66,
+      "2": 1382,
+      "3": 66,
+      "4": 1
+    },
+    "number_of_hasse_covers": 26296,
+    "number_of_quotients": 1516,
+    "proper_part_size": 1514
+  },
+  "reference_cross_check": null,
+  "representation": {
+    "chain_orbits": {
+      "by_degree": {
+        "0": {
+          "number_of_chains": 1514,
+          "number_of_orbits": 18,
+          "orbit_size_histogram": {
+            "1": 3,
+            "105": 1,
+            "15": 6,
+            "280": 2,
+            "35": 4,
+            "56": 1,
+            "560": 1
+          },
+          "stabilizer_order_histogram": {
+            "1344": 6,
+            "192": 1,
+            "20160": 3,
+            "36": 1,
+            "360": 1,
+            "576": 4,
+            "72": 2
+          }
+        },
+        "1": {
+          "number_of_chains": 28270,
+          "number_of_orbits": 68,
+          "orbit_size_histogram": {
+            "1": 3,
+            "105": 12,
+            "1120": 2,
+            "120": 3,
+            "15": 12,
+            "1680": 2,
+            "2520": 2,
+            "280": 6,
+            "3360": 2,
+            "35": 9,
+            "420": 6,
+            "56": 2,
+            "560": 5,
+            "840": 2
+          },
+          "stabilizer_order_histogram": {
+            "12": 2,
+            "1344": 12,
+            "168": 3,
+            "18": 2,
+            "192": 12,
+            "20160": 3,
+            "24": 2,
+            "36": 5,
+            "360": 2,
+            "48": 6,
+            "576": 9,
+            "6": 2,
+            "72": 6,
+            "8": 2
+          }
+        },
+        "2": {
+          "number_of_chains": 130112,
+          "number_of_orbits": 79,
+          "orbit_size_histogram": {
+            "1": 1,
+            "10080": 5,
+            "105": 11,
+            "1120": 4,
+            "120": 3,
+            "15": 6,
+            "1680": 4,
+            "2520": 6,
+            "280": 5,
+            "315": 1,
+            "3360": 7,
+            "35": 5,
+            "420": 8,
+            "5040": 2,
+            "56": 1,
+            "560": 5,
+            "6720": 1,
+            "840": 4
+          },
+          "stabilizer_order_histogram": {
+            "12": 4,
+            "1344": 6,
+            "168": 3,
+            "18": 4,
+            "192": 11,
+            "2": 5,
+            "20160": 1,
+            "24": 4,
+            "3": 1,
+            "36": 5,
+            "360": 1,
+            "4": 2,
+            "48": 8,
+            "576": 5,
+            "6": 7,
+            "64": 1,
+            "72": 5,
+            "8": 6
+          }
+        }
+      },
+      "module_interpretation": "For each degree, C_k is the direct sum over chain orbits of Ind_{stabilizer}^{G}(1). Histograms retain orbit and stabilizer orders without dumping every chain."
+    },
+    "group": {
+      "action_set": "The projective points of PG(R-1,q).",
+      "construction": "Faithful projective-point permutation image of GL generators; scalar matrices are the kernel.",
+      "generator_cycle_notation": [
+        "(4,12)(5,13)(6,14)(7,15)",
+        "(1,8,4,2)(3,9,12,6)(5,10)(7,11,13,14)"
+      ],
+      "is_actual_pgl": true,
+      "name": "PGL(4,2)",
+      "number_of_generators": 2,
+      "order": 20160,
+      "permutation_degree": 15,
+      "projective_point_degree": 15
+    },
+    "quotient_orbits": {
+      "number_of_orbits_by_rank": {
+        "0": 1,
+        "1": 4,
+        "2": 10,
+        "3": 4,
+        "4": 1
+      },
+      "orbits_by_rank": {
+        "0": [
+          {
+            "representative_id": 1515,
+            "representative_number_of_flats": 1,
+            "representative_number_of_loops": 15,
+            "size": 1,
+            "stabilizer_order": 20160
+          }
+        ],
+        "1": [
+          {
+            "representative_id": 1449,
+            "representative_number_of_flats": 2,
+            "representative_number_of_loops": 0,
+            "size": 1,
+            "stabilizer_order": 20160
+          },
+          {
+            "representative_id": 1450,
+            "representative_number_of_flats": 2,
+            "representative_number_of_loops": 1,
+            "size": 15,
+            "stabilizer_order": 1344
+          },
+          {
+            "representative_id": 1500,
+            "representative_number_of_flats": 2,
+            "representative_number_of_loops": 7,
+            "size": 15,
+            "stabilizer_order": 1344
+          },
+          {
+            "representative_id": 1465,
+            "representative_number_of_flats": 2,
+            "representative_number_of_loops": 3,
+            "size": 35,
+            "stabilizer_order": 576
+          }
+        ],
+        "2": [
+          {
+            "representative_id": 67,
+            "representative_number_of_flats": 17,
+            "representative_number_of_loops": 0,
+            "size": 1,
+            "stabilizer_order": 20160
+          },
+          {
+            "representative_id": 1279,
+            "representative_number_of_flats": 9,
+            "representative_number_of_loops": 1,
+            "size": 15,
+            "stabilizer_order": 1344
+          },
+          {
+            "representative_id": 1294,
+            "representative_number_of_flats": 11,
+            "representative_number_of_loops": 0,
+            "size": 15,
+            "stabilizer_order": 1344
+          },
+          {
+            "representative_id": 68,
+            "representative_number_of_flats": 15,
+            "representative_number_of_loops": 0,
+            "size": 35,
+            "stabilizer_order": 576
+          },
+          {
+            "representative_id": 1414,
+            "representative_number_of_flats": 5,
+            "representative_number_of_loops": 3,
+            "size": 35,
+            "stabilizer_order": 576
+          },
+          {
+            "representative_id": 599,
+            "representative_number_of_flats": 7,
+            "representative_number_of_loops": 0,
+            "size": 56,
+            "stabilizer_order": 360
+          },
+          {
+            "representative_id": 1295,
+            "representative_number_of_flats": 7,
+            "representative_number_of_loops": 1,
+            "size": 105,
+            "stabilizer_order": 192
+          },
+          {
+            "representative_id": 76,
+            "representative_number_of_flats": 13,
+            "representative_number_of_loops": 0,
+            "size": 280,
+            "stabilizer_order": 72
+          },
+          {
+            "representative_id": 196,
+            "representative_number_of_flats": 9,
+            "representative_number_of_loops": 0,
+            "size": 280,
+            "stabilizer_order": 72
+          },
+          {
+            "representative_id": 111,
+            "representative_number_of_flats": 11,
+            "representative_number_of_loops": 0,
+            "size": 560,
+            "stabilizer_order": 36
+          }
+        ],
+        "3": [
+          {
+            "representative_id": 1,
+            "representative_number_of_flats": 52,
+            "representative_number_of_loops": 0,
+            "size": 1,
+            "stabilizer_order": 20160
+          },
+          {
+            "representative_id": 2,
+            "representative_number_of_flats": 46,
+            "representative_number_of_loops": 0,
+            "size": 15,
+            "stabilizer_order": 1344
+          },
+          {
+            "representative_id": 52,
+            "representative_number_of_flats": 16,
+            "representative_number_of_loops": 1,
+            "size": 15,
+            "stabilizer_order": 1344
+          },
+          {
+            "representative_id": 17,
+            "representative_number_of_flats": 34,
+            "representative_number_of_loops": 0,
+            "size": 35,
+            "stabilizer_order": 576
+          }
+        ],
+        "4": [
+          {
+            "representative_id": 0,
+            "representative_number_of_flats": 67,
+            "representative_number_of_loops": 0,
+            "size": 1,
+            "stabilizer_order": 20160
+          }
+        ]
+      }
+    },
+    "top_homology_character": {
+      "character_values": [
+        103355,
+        65,
+        971,
+        5,
+        0,
+        0,
+        867,
+        7,
+        275,
+        3,
+        27,
+        0,
+        0,
+        0
+      ],
+      "class_rows": [
+        {
+          "centralizer_order": 20160,
+          "class_index": 1,
+          "class_size": 1,
+          "element_order": 1,
+          "fixed_action_points": 15,
+          "fixed_chain_counts": [
+            1514,
+            28270,
+            130112
+          ],
+          "fixed_poset_moebius_number": 103355,
+          "fixed_projective_points": 15,
+          "fixed_proper_quotients_by_rank": {
+            "1": 66,
+            "2": 1382,
+            "3": 66
+          },
+          "top_homology_character": 103355
+        },
+        {
+          "centralizer_order": 18,
+          "class_index": 2,
+          "class_size": 1120,
+          "element_order": 3,
+          "fixed_action_points": 3,
+          "fixed_chain_counts": [
+            41,
+            193,
+            218
+          ],
+          "fixed_poset_moebius_number": 65,
+          "fixed_projective_points": 3,
+          "fixed_proper_quotients_by_rank": {
+            "1": 9,
+            "2": 23,
+            "3": 9
+          },
+          "top_homology_character": 65
+        },
+        {
+          "centralizer_order": 192,
+          "class_index": 3,
+          "class_size": 105,
+          "element_order": 2,
+          "fixed_action_points": 7,
+          "fixed_chain_counts": [
+            130,
+            1094,
+            1936
+          ],
+          "fixed_poset_moebius_number": 971,
+          "fixed_projective_points": 7,
+          "fixed_proper_quotients_by_rank": {
+            "1": 26,
+            "2": 78,
+            "3": 26
+          },
+          "top_homology_character": 971
+        },
+        {
+          "centralizer_order": 6,
+          "class_index": 4,
+          "class_size": 3360,
+          "element_order": 6,
+          "fixed_action_points": 1,
+          "fixed_chain_counts": [
+            19,
+            59,
+            46
+          ],
+          "fixed_poset_moebius_number": 5,
+          "fixed_projective_points": 1,
+          "fixed_proper_quotients_by_rank": {
+            "1": 5,
+            "2": 9,
+            "3": 5
+          },
+          "top_homology_character": 5
+        },
+        {
+          "centralizer_order": 7,
+          "class_index": 5,
+          "class_size": 2880,
+          "element_order": 7,
+          "fixed_action_points": 1,
+          "fixed_chain_counts": [
+            9,
+            18,
+            10
+          ],
+          "fixed_poset_moebius_number": 0,
+          "fixed_projective_points": 1,
+          "fixed_proper_quotients_by_rank": {
+            "1": 3,
+            "2": 3,
+            "3": 3
+          },
+          "top_homology_character": 0
+        },
+        {
+          "centralizer_order": 7,
+          "class_index": 6,
+          "class_size": 2880,
+          "element_order": 7,
+          "fixed_action_points": 1,
+          "fixed_chain_counts": [
+            9,
+            18,
+            10
+          ],
+          "fixed_poset_moebius_number": 0,
+          "fixed_projective_points": 1,
+          "fixed_proper_quotients_by_rank": {
+            "1": 3,
+            "2": 3,
+            "3": 3
+          },
+          "top_homology_character": 0
+        },
+        {
+          "centralizer_order": 96,
+          "class_index": 7,
+          "class_size": 210,
+          "element_order": 2,
+          "fixed_action_points": 3,
+          "fixed_chain_counts": [
+            158,
+            1058,
+            1768
+          ],
+          "fixed_poset_moebius_number": 867,
+          "fixed_projective_points": 3,
+          "fixed_proper_quotients_by_rank": {
+            "1": 14,
+            "2": 130,
+            "3": 14
+          },
+          "top_homology_character": 867
+        },
+        {
+          "centralizer_order": 8,
+          "class_index": 8,
+          "class_size": 2520,
+          "element_order": 4,
+          "fixed_action_points": 1,
+          "fixed_chain_counts": [
+            20,
+            60,
+            48
+          ],
+          "fixed_poset_moebius_number": 7,
+          "fixed_projective_points": 1,
+          "fixed_proper_quotients_by_rank": {
+            "1": 4,
+            "2": 12,
+            "3": 4
+          },
+          "top_homology_character": 7
+        },
+        {
+          "centralizer_order": 180,
+          "class_index": 9,
+          "class_size": 112,
+          "element_order": 3,
+          "fixed_action_points": 0,
+          "fixed_chain_counts": [
+            89,
+            430,
+            617
+          ],
+          "fixed_poset_moebius_number": 275,
+          "fixed_projective_points": 0,
+          "fixed_proper_quotients_by_rank": {
+            "1": 6,
+            "2": 77,
+            "3": 6
+          },
+          "top_homology_character": 275
+        },
+        {
+          "centralizer_order": 12,
+          "class_index": 10,
+          "class_size": 1680,
+          "element_order": 6,
+          "fixed_action_points": 0,
+          "fixed_chain_counts": [
+            17,
+            38,
+            25
+          ],
+          "fixed_poset_moebius_number": 3,
+          "fixed_projective_points": 0,
+          "fixed_proper_quotients_by_rank": {
+            "1": 2,
+            "2": 13,
+            "3": 2
+          },
+          "top_homology_character": 3
+        },
+        {
+          "centralizer_order": 16,
+          "class_index": 11,
+          "class_size": 1260,
+          "element_order": 4,
+          "fixed_action_points": 3,
+          "fixed_chain_counts": [
+            38,
+            162,
+            152
+          ],
+          "fixed_poset_moebius_number": 27,
+          "fixed_projective_points": 3,
+          "fixed_proper_quotients_by_rank": {
+            "1": 10,
+            "2": 18,
+            "3": 10
+          },
+          "top_homology_character": 27
+        },
+        {
+          "centralizer_order": 15,
+          "class_index": 12,
+          "class_size": 1344,
+          "element_order": 5,
+          "fixed_action_points": 0,
+          "fixed_chain_counts": [
+            4,
+            5,
+            2
+          ],
+          "fixed_poset_moebius_number": 0,
+          "fixed_projective_points": 0,
+          "fixed_proper_quotients_by_rank": {
+            "1": 1,
+            "2": 2,
+            "3": 1
+          },
+          "top_homology_character": 0
+        },
+        {
+          "centralizer_order": 15,
+          "class_index": 13,
+          "class_size": 1344,
+          "element_order": 15,
+          "fixed_action_points": 0,
+          "fixed_chain_counts": [
+            4,
+            5,
+            2
+          ],
+          "fixed_poset_moebius_number": 0,
+          "fixed_projective_points": 0,
+          "fixed_proper_quotients_by_rank": {
+            "1": 1,
+            "2": 2,
+            "3": 1
+          },
+          "top_homology_character": 0
+        },
+        {
+          "centralizer_order": 15,
+          "class_index": 14,
+          "class_size": 1344,
+          "element_order": 15,
+          "fixed_action_points": 0,
+          "fixed_chain_counts": [
+            4,
+            5,
+            2
+          ],
+          "fixed_poset_moebius_number": 0,
+          "fixed_projective_points": 0,
+          "fixed_proper_quotients_by_rank": {
+            "1": 1,
+            "2": 2,
+            "3": 1
+          },
+          "top_homology_character": 0
+        }
+      ],
+      "group_order": 20160,
+      "identity_dimension_check": 103355,
+      "irreducible_decomposition": {
+        "constituents": [
+          {
+            "character_table_row": 1,
+            "character_values": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "degree": 1,
+            "multiplicity": 28
+          },
+          {
+            "character_table_row": 2,
+            "character_values": [
+              7,
+              1,
+              -1,
+              -1,
+              0,
+              0,
+              3,
+              1,
+              4,
+              0,
+              -1,
+              2,
+              -1,
+              -1
+            ],
+            "degree": 7,
+            "multiplicity": 66
+          },
+          {
+            "character_table_row": 3,
+            "character_values": [
+              14,
+              2,
+              6,
+              0,
+              0,
+              0,
+              2,
+              0,
+              -1,
+              -1,
+              2,
+              -1,
+              -1,
+              -1
+            ],
+            "degree": 14,
+            "multiplicity": 129
+          },
+          {
+            "character_table_row": 4,
+            "character_values": [
+              20,
+              -1,
+              4,
+              1,
+              -1,
+              -1,
+              4,
+              0,
+              5,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "degree": 20,
+            "multiplicity": 164
+          },
+          {
+            "character_table_row": 5,
+            "character_values": [
+              21,
+              0,
+              -3,
+              0,
+              0,
+              0,
+              1,
+              -1,
+              6,
+              -2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "degree": 21,
+            "multiplicity": 111
+          },
+          {
+            "character_table_row": 6,
+            "character_values": [
+              21,
+              0,
+              -3,
+              0,
+              0,
+              0,
+              1,
+              -1,
+              -3,
+              1,
+              1,
+              1,
+              "-zeta15^7 + zeta15^5 - 2*zeta15^4 + zeta15^3 - zeta15^2 - 2*zeta15 + 1",
+              "zeta15^7 - zeta15^5 + 2*zeta15^4 - zeta15^3 + zeta15^2 + 2*zeta15 - 2"
+            ],
+            "degree": 21,
+            "multiplicity": 98
+          },
+          {
+            "character_table_row": 7,
+            "character_values": [
+              21,
+              0,
+              -3,
+              0,
+              0,
+              0,
+              1,
+              -1,
+              -3,
+              1,
+              1,
+              1,
+              "zeta15^7 - zeta15^5 + 2*zeta15^4 - zeta15^3 + zeta15^2 + 2*zeta15 - 2",
+              "-zeta15^7 + zeta15^5 - 2*zeta15^4 + zeta15^3 - zeta15^2 - 2*zeta15 + 1"
+            ],
+            "degree": 21,
+            "multiplicity": 98
+          },
+          {
+            "character_table_row": 8,
+            "character_values": [
+              28,
+              1,
+              -4,
+              -1,
+              0,
+              0,
+              4,
+              0,
+              1,
+              1,
+              0,
+              -2,
+              1,
+              1
+            ],
+            "degree": 28,
+            "multiplicity": 164
+          },
+          {
+            "character_table_row": 9,
+            "character_values": [
+              35,
+              2,
+              3,
+              0,
+              0,
+              0,
+              -5,
+              -1,
+              5,
+              1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "degree": 35,
+            "multiplicity": 162
+          },
+          {
+            "character_table_row": 10,
+            "character_values": [
+              45,
+              0,
+              -3,
+              0,
+              "-zeta7^4 - zeta7^2 - zeta7 - 1",
+              "zeta7^4 + zeta7^2 + zeta7",
+              -3,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "degree": 45,
+            "multiplicity": 191
+          },
+          {
+            "character_table_row": 11,
+            "character_values": [
+              45,
+              0,
+              -3,
+              0,
+              "zeta7^4 + zeta7^2 + zeta7",
+              "-zeta7^4 - zeta7^2 - zeta7 - 1",
+              -3,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "degree": 45,
+            "multiplicity": 191
+          },
+          {
+            "character_table_row": 12,
+            "character_values": [
+              56,
+              -1,
+              8,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              -4,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "degree": 56,
+            "multiplicity": 317
+          },
+          {
+            "character_table_row": 13,
+            "character_values": [
+              64,
+              -2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              4,
+              0,
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "degree": 64,
+            "multiplicity": 327
+          },
+          {
+            "character_table_row": 14,
+            "character_values": [
+              70,
+              1,
+              -2,
+              1,
+              0,
+              0,
+              2,
+              0,
+              -5,
+              -1,
+              -2,
+              0,
+              0,
+              0
+            ],
+            "degree": 70,
+            "multiplicity": 360
+          }
+        ],
+        "labelling_note": "Rows are Sage/GAP character-table rows. General family names such as Steinberg are not inferred automatically.",
+        "reconstructed_dimension": 103355
+      },
+      "method": "fixed_chain_hopf_trace",
+      "number_of_conjugacy_classes": 14,
+      "permutation_degree": 15,
+      "theorem_boundary": "Uses top-degree concentration from shellability. Without it, the same alternating sum is only a virtual homology character.",
+      "top_degree": 2
+    }
+  },
+  "schema_version": 2,
+  "timings_seconds": {
+    "deep_validation": 0.0,
+    "geometry": 0.16888673200000426,
+    "homology": 0.1972296030000109,
+    "quotient_enumeration": 4.566455434000005,
+    "reference_cross_check": 0.0,
+    "representation": 2.3706209470000204
+  }
+}

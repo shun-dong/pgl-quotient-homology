@@ -1,0 +1,430 @@
+{
+  "definition": {
+    "proper_part": "Qbar(M) = Q(M) minus its rank-zero minimum and M.",
+    "q_equals_one_convention": "For q=1 only, PG(R-1,1) means the combinatorial free matroid U_{R,R}, with natural symmetry group S_R. No finite field GF(1) or actual PGL_R(1) is constructed.",
+    "quotient": "N <= M iff L(N) is a subset of L(M) on the same labelled ground set (identity strong map).",
+    "rank_convention": "vector_rank R = matroid rank; geometry is PG(R-1,q); top reduced homology degree is R-2."
+  },
+  "geometry": {
+    "display_name": "PG(2,2)",
+    "flats_by_rank": {
+      "0": 1,
+      "1": 7,
+      "2": 7,
+      "3": 1
+    },
+    "formal_projective_name": "PG(2,2)",
+    "is_actual_finite_field": true,
+    "model_kind": "finite_field_projective_geometry",
+    "number_of_flats": 16,
+    "number_of_points": 7,
+    "projective_dimension": 2,
+    "projective_dimension_is_formal": false,
+    "q": 2,
+    "semantic_note": "Constructed over the genuine finite field GF(q).",
+    "symmetry_group_name": "PGL(3,2)",
+    "vector_rank": 3
+  },
+  "homology": {
+    "matrix": {
+      "boundary_ranks": [
+        1,
+        29
+      ],
+      "boundary_shapes": [
+        [
+          1,
+          30
+        ],
+        [
+          30,
+          78
+        ]
+      ],
+      "boundary_squared_zero": [
+        true
+      ],
+      "coefficient_field": "Rational Field",
+      "f_vector": [
+        30,
+        78
+      ],
+      "method": "exact_sparse_boundary_ranks",
+      "reduced_betti_numbers": {
+        "1": 49
+      },
+      "reduced_euler_characteristic": -49
+    },
+    "selected_method": "matrix",
+    "shellable_euler": {
+      "coefficient_ring": "ZZ",
+      "f_vector": [
+        30,
+        78
+      ],
+      "homology_concentrated_in_top_degree": true,
+      "method": "shellability_plus_reduced_euler_characteristic",
+      "moebius_number": -49,
+      "reduced_betti_numbers": {
+        "1": 49
+      },
+      "reduced_euler_characteristic": -49,
+      "theorem_boundary": "Uses purity and shellability of the proper quotient order complex; no boundary-matrix rank was computed in this mode.",
+      "top_degree": 1,
+      "torsion_free": true
+    }
+  },
+  "limits": {
+    "max_chains": 5000000,
+    "max_cuts_per_object": 500000,
+    "max_group_order": 2000000,
+    "max_quotients": 200000
+  },
+  "quotient_poset": {
+    "comparability_counts_by_rank": {
+      "1<2": 78
+    },
+    "cover_counts_by_rank": {
+      "1->0": 15,
+      "2->1": 78,
+      "3->2": 15
+    },
+    "enumeration_stats": {
+      "duplicate_quotients": 77,
+      "elementary_quotients_built": 108,
+      "modular_cuts_seen": 108
+    },
+    "level_sizes": {
+      "0": 1,
+      "1": 15,
+      "2": 15,
+      "3": 1
+    },
+    "number_of_hasse_covers": 108,
+    "number_of_quotients": 32,
+    "proper_part_size": 30
+  },
+  "reference_cross_check": {
+    "agrees_with_modular_cut_bfs": true,
+    "method": "exhaustive_flat_subfamilies_plus_flat_partition_axiom",
+    "number_of_candidate_families": 32768,
+    "number_of_valid_quotients": 32
+  },
+  "representation": {
+    "chain_orbits": {
+      "by_degree": {
+        "0": {
+          "number_of_chains": 30,
+          "number_of_orbits": 6,
+          "orbit_size_histogram": {
+            "1": 2,
+            "7": 4
+          },
+          "stabilizer_order_histogram": {
+            "168": 2,
+            "24": 4
+          }
+        },
+        "1": {
+          "number_of_chains": 78,
+          "number_of_orbits": 7,
+          "orbit_size_histogram": {
+            "1": 1,
+            "21": 1,
+            "28": 1,
+            "7": 4
+          },
+          "stabilizer_order_histogram": {
+            "168": 1,
+            "24": 4,
+            "6": 1,
+            "8": 1
+          }
+        }
+      },
+      "module_interpretation": "For each degree, C_k is the direct sum over chain orbits of Ind_{stabilizer}^{G}(1). Histograms retain orbit and stabilizer orders without dumping every chain."
+    },
+    "group": {
+      "action_set": "The projective points of PG(R-1,q).",
+      "construction": "Faithful projective-point permutation image of GL generators; scalar matrices are the kernel.",
+      "generator_cycle_notation": [
+        "(2,6)(3,7)",
+        "(1,4,2)(3,5,6)"
+      ],
+      "is_actual_pgl": true,
+      "name": "PGL(3,2)",
+      "number_of_generators": 2,
+      "order": 168,
+      "permutation_degree": 7,
+      "projective_point_degree": 7
+    },
+    "quotient_orbits": {
+      "number_of_orbits_by_rank": {
+        "0": 1,
+        "1": 3,
+        "2": 3,
+        "3": 1
+      },
+      "orbits_by_rank": {
+        "0": [
+          {
+            "representative_id": 31,
+            "representative_number_of_flats": 1,
+            "representative_number_of_loops": 7,
+            "size": 1,
+            "stabilizer_order": 168
+          }
+        ],
+        "1": [
+          {
+            "representative_id": 16,
+            "representative_number_of_flats": 2,
+            "representative_number_of_loops": 0,
+            "size": 1,
+            "stabilizer_order": 168
+          },
+          {
+            "representative_id": 17,
+            "representative_number_of_flats": 2,
+            "representative_number_of_loops": 1,
+            "size": 7,
+            "stabilizer_order": 24
+          },
+          {
+            "representative_id": 24,
+            "representative_number_of_flats": 2,
+            "representative_number_of_loops": 3,
+            "size": 7,
+            "stabilizer_order": 24
+          }
+        ],
+        "2": [
+          {
+            "representative_id": 1,
+            "representative_number_of_flats": 9,
+            "representative_number_of_loops": 0,
+            "size": 1,
+            "stabilizer_order": 168
+          },
+          {
+            "representative_id": 2,
+            "representative_number_of_flats": 7,
+            "representative_number_of_loops": 0,
+            "size": 7,
+            "stabilizer_order": 24
+          },
+          {
+            "representative_id": 9,
+            "representative_number_of_flats": 5,
+            "representative_number_of_loops": 1,
+            "size": 7,
+            "stabilizer_order": 24
+          }
+        ],
+        "3": [
+          {
+            "representative_id": 0,
+            "representative_number_of_flats": 16,
+            "representative_number_of_loops": 0,
+            "size": 1,
+            "stabilizer_order": 168
+          }
+        ]
+      }
+    },
+    "top_homology_character": {
+      "character_values": [
+        49,
+        9,
+        1,
+        1,
+        0,
+        0
+      ],
+      "class_rows": [
+        {
+          "centralizer_order": 168,
+          "class_index": 1,
+          "class_size": 1,
+          "element_order": 1,
+          "fixed_action_points": 7,
+          "fixed_chain_counts": [
+            30,
+            78
+          ],
+          "fixed_poset_moebius_number": -49,
+          "fixed_projective_points": 7,
+          "fixed_proper_quotients_by_rank": {
+            "1": 15,
+            "2": 15
+          },
+          "top_homology_character": 49
+        },
+        {
+          "centralizer_order": 8,
+          "class_index": 2,
+          "class_size": 21,
+          "element_order": 2,
+          "fixed_action_points": 3,
+          "fixed_chain_counts": [
+            14,
+            22
+          ],
+          "fixed_poset_moebius_number": -9,
+          "fixed_projective_points": 3,
+          "fixed_proper_quotients_by_rank": {
+            "1": 7,
+            "2": 7
+          },
+          "top_homology_character": 9
+        },
+        {
+          "centralizer_order": 4,
+          "class_index": 3,
+          "class_size": 42,
+          "element_order": 4,
+          "fixed_action_points": 1,
+          "fixed_chain_counts": [
+            6,
+            6
+          ],
+          "fixed_poset_moebius_number": -1,
+          "fixed_projective_points": 1,
+          "fixed_proper_quotients_by_rank": {
+            "1": 3,
+            "2": 3
+          },
+          "top_homology_character": 1
+        },
+        {
+          "centralizer_order": 3,
+          "class_index": 4,
+          "class_size": 56,
+          "element_order": 3,
+          "fixed_action_points": 1,
+          "fixed_chain_counts": [
+            6,
+            6
+          ],
+          "fixed_poset_moebius_number": -1,
+          "fixed_projective_points": 1,
+          "fixed_proper_quotients_by_rank": {
+            "1": 3,
+            "2": 3
+          },
+          "top_homology_character": 1
+        },
+        {
+          "centralizer_order": 7,
+          "class_index": 5,
+          "class_size": 24,
+          "element_order": 7,
+          "fixed_action_points": 0,
+          "fixed_chain_counts": [
+            2,
+            1
+          ],
+          "fixed_poset_moebius_number": 0,
+          "fixed_projective_points": 0,
+          "fixed_proper_quotients_by_rank": {
+            "1": 1,
+            "2": 1
+          },
+          "top_homology_character": 0
+        },
+        {
+          "centralizer_order": 7,
+          "class_index": 6,
+          "class_size": 24,
+          "element_order": 7,
+          "fixed_action_points": 0,
+          "fixed_chain_counts": [
+            2,
+            1
+          ],
+          "fixed_poset_moebius_number": 0,
+          "fixed_projective_points": 0,
+          "fixed_proper_quotients_by_rank": {
+            "1": 1,
+            "2": 1
+          },
+          "top_homology_character": 0
+        }
+      ],
+      "group_order": 168,
+      "identity_dimension_check": 49,
+      "irreducible_decomposition": {
+        "constituents": [
+          {
+            "character_table_row": 1,
+            "character_values": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "degree": 1,
+            "multiplicity": 2
+          },
+          {
+            "character_table_row": 4,
+            "character_values": [
+              6,
+              2,
+              0,
+              0,
+              -1,
+              -1
+            ],
+            "degree": 6,
+            "multiplicity": 4
+          },
+          {
+            "character_table_row": 5,
+            "character_values": [
+              7,
+              -1,
+              -1,
+              1,
+              0,
+              0
+            ],
+            "degree": 7,
+            "multiplicity": 1
+          },
+          {
+            "character_table_row": 6,
+            "character_values": [
+              8,
+              0,
+              0,
+              -1,
+              1,
+              1
+            ],
+            "degree": 8,
+            "multiplicity": 2
+          }
+        ],
+        "labelling_note": "Rows are Sage/GAP character-table rows. General family names such as Steinberg are not inferred automatically.",
+        "reconstructed_dimension": 49
+      },
+      "method": "fixed_chain_hopf_trace",
+      "number_of_conjugacy_classes": 6,
+      "permutation_degree": 7,
+      "theorem_boundary": "Uses top-degree concentration from shellability. Without it, the same alternating sum is only a virtual homology character.",
+      "top_degree": 1
+    }
+  },
+  "schema_version": 2,
+  "timings_seconds": {
+    "deep_validation": 0.0,
+    "geometry": 0.12996057799999505,
+    "homology": 0.01882392800000332,
+    "quotient_enumeration": 0.0015588100000059057,
+    "reference_cross_check": 0.07368776000001276,
+    "representation": 1.3939717169999994
+  }
+}
